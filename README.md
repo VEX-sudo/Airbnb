@@ -129,7 +129,7 @@ Show what the dashboard looks like.
 
 Example:
 
-![Airbnb Dashboard Preview](Snapshot%20of%20the%20Dashboard.png)
+![Airbnb Dashboard Preview](https://github.com/VEX-sudo/Airbnb/blob/main/Snapshort%20of%20Airbnb%20report.png)
 
 ---
 
